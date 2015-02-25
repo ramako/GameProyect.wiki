@@ -1,12 +1,21 @@
 # Propuesta del proyecto.
 
 ## Descripción general.
+El juego será un plataformas 2D. Como en cualquier plataformas, el diseño de los niveles tendrá que ser cuidado. En principio constará de un solo nivel, relativamente corto, con enemigos en él y un enemigo final al que se le aplicarán tecnicas de inteligencia artificial.
 
 ## Género
 Plataformas
 ## Audiencia
+En principio está enfocado a adultos, en un rango de edad entre 20-25 años.
 
 ## Videojuegos del mismo segmento
 ### Nombre
+Super Mario World
 ### Compañia
- 
+Nintendo
+
+
+### Nombre
+Donkey Kong Country
+### Compañia
+Rare
