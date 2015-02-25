@@ -68,7 +68,9 @@ No tiene
 
 ### Limitaciones
 
-* Los patrones de los enemigos finales son simples y repetitivos.
+* Enemigos finales repetitivos
+
+* Patrones de los enemigos finales bastante simples.
 
 * Historia sin ningún aliciente.
 
