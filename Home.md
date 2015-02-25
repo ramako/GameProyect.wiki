@@ -18,7 +18,7 @@ Super Nintendo Entertainment System
 ### Comercialización
 Venta física
 ### Página web
-
+No tiene
 ### Capturas de pantalla
 
 ### Carácteristicas destacadas
@@ -40,7 +40,7 @@ Super Nintendo Entertainment System
 ### Comercialización
 Venta física
 ### Página web
-
+No tiene
 ### Capturas de pantalla
 ![](http://i11d.3djuegos.com/juegos/9285/donkey_kong_country/fotos/set/donkey_kong_country-2108048.jpg)
 
@@ -57,7 +57,7 @@ Venta física
 
 * Combinación de dos personajes diferentes con diferentes características.
 
-* Niveles con planteamientos muy distintos (acuáticos, 
+* Niveles con planteamientos muy distintos (acuáticos, niveles en railes)
 ### Limitaciones
 
 * Los patrones de los enemigos finales son simples y repetitivos.
@@ -73,9 +73,10 @@ Sega Mega Drive
 ### Comercialización
 Venta física
 ### Página web
-
+No tiene
 ### Capturas de pantalla
 
 ### Carácteristicas destacadas
+* Velocidad frenética en los niveles.
 
 ### Limitaciones
