@@ -13,9 +13,50 @@ En principio está enfocado a adultos, en un rango de edad entre 20-25 años.
 Super Mario World
 ### Compañia
 Nintendo
+### Plataforma
+Super Nintendo Entertainment System
+### Comercialización
 
+### Página web
+
+### Capturas de pantalla
+
+### Carácteristicas destacadas
+
+### Limitaciones
+
+***
 
 ### Nombre
 Donkey Kong Country
-### Compañia
-Rare
+### Compañia desarrolladora / distribuidora
+Rare / Nintendo
+### Plataforma
+Super Nintendo Entertainment System
+### Comercialización
+
+### Página web
+
+### Capturas de pantalla
+
+### Carácteristicas destacadas
+
+### Limitaciones
+
+***
+
+### Nombre
+
+### Compañia desarrolladora / distribuidora
+
+### Plataforma
+
+### Comercialización
+
+### Página web
+
+### Capturas de pantalla
+
+### Carácteristicas destacadas
+
+### Limitaciones
