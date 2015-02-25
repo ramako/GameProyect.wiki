@@ -65,6 +65,7 @@ No tiene
 * Combinación de dos personajes diferentes con diferentes características.
 
 * Niveles con planteamientos muy distintos (acuáticos, niveles en railes)
+
 ### Limitaciones
 
 * Los patrones de los enemigos finales son simples y repetitivos.
