@@ -16,15 +16,15 @@ Nintendo
 ### Plataforma
 Super Nintendo Entertainment System
 ### Comercialización
-
+Venta física
 ### Página web
 
 ### Capturas de pantalla
 
 ### Carácteristicas destacadas
-*Diseño de niveles
+* Diseño de niveles
 
-*Distintos poderes
+* Distintos poderes que añaden nueva jugabilidad
 
 
 ### Limitaciones
@@ -38,7 +38,7 @@ Rare / Nintendo
 ### Plataforma
 Super Nintendo Entertainment System
 ### Comercialización
-Compra física
+Venta física
 ### Página web
 
 ### Capturas de pantalla
@@ -71,7 +71,7 @@ Sega
 ### Plataforma
 Sega Mega Drive
 ### Comercialización
-
+Venta física
 ### Página web
 
 ### Capturas de pantalla
