@@ -22,7 +22,11 @@ Super Nintendo Entertainment System
 ### Capturas de pantalla
 
 ### Carácteristicas destacadas
-Diseño de niveles.
+*Diseño de niveles
+
+*Distintos poderes
+
+
 ### Limitaciones
 
 ***
@@ -34,7 +38,7 @@ Rare / Nintendo
 ### Plataforma
 Super Nintendo Entertainment System
 ### Comercialización
-
+Compra física
 ### Página web
 
 ### Capturas de pantalla
@@ -43,9 +47,17 @@ Super Nintendo Entertainment System
 ![](http://199.101.98.242/media/shots/33505-Donkey_Kong_Country_(USA)-10.jpg)
 
 ### Carácteristicas destacadas
-Técnicamente avanzado en su tiempo.
-Diseño de niveles.
+* Técnicamente avanzado en su tiempo.
 
+* Diseño de niveles.
+
+* Mecánica del juego
+
+* Muchos elementos secretos y escondidos
+
+* Combinación de dos personajes diferentes con diferentes características.
+
+* Niveles con planteamientos muy distintos (acuáticos, 
 ### Limitaciones
 
 ***
