@@ -39,6 +39,9 @@ Super Nintendo Entertainment System
 
 ### Capturas de pantalla
 ![](http://i11d.3djuegos.com/juegos/9285/donkey_kong_country/fotos/set/donkey_kong_country-2108048.jpg)
+
+![](http://199.101.98.242/media/shots/33505-Donkey_Kong_Country_(USA)-10.jpg)
+
 ### Carácteristicas destacadas
 Técnicamente avanzado en su tiempo.
 Diseño de niveles.
