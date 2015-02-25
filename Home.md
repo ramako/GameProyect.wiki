@@ -22,7 +22,7 @@ Super Nintendo Entertainment System
 ### Capturas de pantalla
 
 ### Carácteristicas destacadas
-
+Diseño de niveles.
 ### Limitaciones
 
 ***
@@ -40,17 +40,19 @@ Super Nintendo Entertainment System
 ### Capturas de pantalla
 
 ### Carácteristicas destacadas
+Técnicamente avanzado en su tiempo.
+Diseño de niveles.
 
 ### Limitaciones
 
 ***
 
 ### Nombre
-
+Sonic the Hedgehog 2
 ### Compañia desarrolladora / distribuidora
-
+Sega
 ### Plataforma
-
+Sega Mega Drive
 ### Comercialización
 
 ### Página web
