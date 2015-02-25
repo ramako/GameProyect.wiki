@@ -16,7 +16,7 @@ Nintendo
 ### Plataforma
 Super Nintendo Entertainment System
 ### Comercialización
-Venta física
+Venta física, cartucho.
 ### Página web
 No tiene
 ### Capturas de pantalla
@@ -24,10 +24,17 @@ No tiene
 ### Carácteristicas destacadas
 * Diseño de niveles
 
+* Diseño artístico
+
 * Distintos poderes que añaden nueva jugabilidad
 
+* Jugabilidad
 
 ### Limitaciones
+
+* Técnicamente desfasado (Donkey Kong Country)
+
+* 
 
 ***
 
@@ -38,7 +45,7 @@ Rare / Nintendo
 ### Plataforma
 Super Nintendo Entertainment System
 ### Comercialización
-Venta física
+Venta física, cartucho.
 ### Página web
 No tiene
 ### Capturas de pantalla
@@ -71,7 +78,7 @@ Sega
 ### Plataforma
 Sega Mega Drive
 ### Comercialización
-Venta física
+Venta física, cartucho.
 ### Página web
 No tiene
 ### Capturas de pantalla
