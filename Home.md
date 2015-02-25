@@ -34,7 +34,7 @@ No tiene
 
 * Técnicamente desfasado (Donkey Kong Country)
 
-* 
+* Historia sin ningún aliciente.
 
 ***
 
@@ -53,7 +53,7 @@ No tiene
 
 ![](http://199.101.98.242/media/shots/33505-Donkey_Kong_Country_(USA)-10.jpg)
 
-### Carácteristicas destacadas
+### Características destacadas
 * Técnicamente avanzado en su tiempo.
 
 * Diseño de niveles.
@@ -69,6 +69,8 @@ No tiene
 ### Limitaciones
 
 * Los patrones de los enemigos finales son simples y repetitivos.
+
+* Historia sin ningún aliciente.
 
 ***
 
@@ -88,3 +90,5 @@ No tiene
 * Velocidad frenética en los niveles.
 
 ### Limitaciones
+
+* Historia sin ningún aliciente.
