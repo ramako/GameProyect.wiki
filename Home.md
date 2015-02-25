@@ -60,6 +60,8 @@ Compra física
 * Niveles con planteamientos muy distintos (acuáticos, 
 ### Limitaciones
 
+* Los patrones de los enemigos finales son simples y repetitivos.
+
 ***
 
 ### Nombre
