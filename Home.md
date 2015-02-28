@@ -7,6 +7,8 @@ Como en cualquier plataformas, el diseño de los niveles tendrá que ser cuidado
 
 En principio constará de un solo nivel, relativamente corto, con enemigos en él y un enemigo final al que se le aplicarán técnicas de inteligencia artificial.
 
+Versión jugable en la que se incluye publicidad para generar ingresos. 
+
 ## Género
 Plataformas
 ## Audiencia
