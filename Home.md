@@ -92,7 +92,8 @@ Venta física, cartucho.
 ### Página web
 No tiene
 ### Capturas de pantalla
-
+![](http://www.dotemu.com/sites/default/files/product/screenshots/sonic-the-hedgehog-2-pc-windows-screenshots__3968_1.jpg)
+![](http://blackmannrobin.com/wp-content/uploads/2013/09/play.jpg)
 ### Carácteristicas destacadas
 * Velocidad frenética en los niveles.
 
