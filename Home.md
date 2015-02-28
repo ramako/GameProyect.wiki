@@ -26,7 +26,7 @@ No tiene
 ### Capturas de pantalla
 ![](http://4.bp.blogspot.com/-Qy4wd7v90Pw/TiDLtvejdMI/AAAAAAAABE0/-NuGtTb9_b4/s400/super_mario_world-2.jpg)
 ![](http://199.101.98.242/media/shots/35787-Super_Mario_World_(USA)-12.jpg)
-### Carácteristicas destacadas
+### Características destacadas
 * Diseño de niveles
 
 * Diseño artístico
@@ -94,7 +94,7 @@ No tiene
 ### Capturas de pantalla
 ![](http://www.dotemu.com/sites/default/files/product/screenshots/sonic-the-hedgehog-2-pc-windows-screenshots__3968_1.jpg)
 ![](http://blackmannrobin.com/wp-content/uploads/2013/09/play.jpg)
-### Carácteristicas destacadas
+### Características destacadas
 * Velocidad frenética en los niveles.
 
 ### Limitaciones
