@@ -25,7 +25,7 @@ Venta física, cartucho.
 No tiene
 ### Capturas de pantalla
 ![](http://4.bp.blogspot.com/-Qy4wd7v90Pw/TiDLtvejdMI/AAAAAAAABE0/-NuGtTb9_b4/s400/super_mario_world-2.jpg)
-
+![](http://199.101.98.242/media/shots/35787-Super_Mario_World_(USA)-12.jpg)
 ### Carácteristicas destacadas
 * Diseño de niveles
 
