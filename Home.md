@@ -39,7 +39,7 @@ No tiene
 
 ### Limitaciones
 
-* Técnicamente desfasado (Donkey Kong Country)
+* Técnicamente desfasado.
 
 * Historia sin ningún aliciente.
 
