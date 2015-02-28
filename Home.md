@@ -99,6 +99,7 @@ No tiene
 
 * Diseño de niveles dinámico.
 
+* Jugabilidad
 
 ### Limitaciones
 
