@@ -99,8 +99,11 @@ No tiene
 
 * Diseño de niveles dinámico.
 
+
 ### Limitaciones
 
 * Historia sin ningún aliciente.
 
 * Demasiadas fases pensadas para correr que exigen poco plataformeo.
+
+* Jefes finales con patrones simples.
