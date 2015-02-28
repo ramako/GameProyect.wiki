@@ -97,6 +97,10 @@ No tiene
 ### Características destacadas
 * Velocidad frenética en los niveles.
 
+* Diseño de niveles dinámico.
+
 ### Limitaciones
 
 * Historia sin ningún aliciente.
+
+* Demasiadas fases pensadas para correr que exigen poco plataformeo.
