@@ -16,6 +16,7 @@ El juego va a ser un plataformas en 2D para la web.
     * Control de versiones.
     * Matar moscas a cañonazos para un juego 2D.
 
+
 ***
 
 * Phaser.io
