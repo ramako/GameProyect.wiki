@@ -16,6 +16,7 @@ El juego va a ser un plataformas en 2D para la web.
     * Control de versiones.
     * Matar moscas a cañonazos para un juego 2D.
 
+
 * Phaser.io
 * http://www.phaser.io
 * Framework
@@ -23,8 +24,15 @@ El juego va a ser un plataformas en 2D para la web.
 * Características
      * Uso de javascript.
      * Código del framework en GitHub.
-     * 
+     * Relativamente fácil de usar.
+     * 3 motores para físicas con complejidad creciente.
 * Limitaciones
      * Rendimiento.
+     * Obligado a usar javascript.
+     * No tiene un diseño modular específico, la arquitectura la creas tu.
+
+*
+*
+
 
 
