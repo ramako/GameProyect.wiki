@@ -61,9 +61,9 @@ Las razones han sido:
 
 * Algunos juegos hechos con Phaser.io 
 
-   ** http://www.zefwebdesign.co.uk/moon/
+   * http://www.zefwebdesign.co.uk/moon/
 
-   ** http://topdownsoccer.foosballmanager.com/
+   * http://topdownsoccer.foosballmanager.com/
 
-   ** http://portalrun.azurewebsites.net/
+   * http://portalrun.azurewebsites.net/
 
