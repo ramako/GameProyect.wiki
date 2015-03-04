@@ -16,6 +16,7 @@ El juego va a ser un plataformas en 2D para la web.
     * Control de versiones.
     * Matar moscas a cañonazos para un juego 2D.
 
+***
 
 * Phaser.io
 * http://www.phaser.io
@@ -30,6 +31,7 @@ El juego va a ser un plataformas en 2D para la web.
      * Rendimiento.
      * Obligado a usar javascript.
      * No tiene un diseño modular específico, la arquitectura la creas tu.
+***
 
 * Construct 2
 * https://www.scirra.com/construct2
