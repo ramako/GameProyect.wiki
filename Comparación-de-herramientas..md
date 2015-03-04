@@ -9,5 +9,22 @@ El juego va a ser un plataformas en 2D para la web.
 * Versión de prueba gratuita.
 * Características
     * Documentación y comunidad muy extensa.
+    * Facilidad de uso.
+    * Multiplataforma.
+* Limitaciones
+    * Limitado a lo que el IDE te ofrece.
+    * Control de versiones.
+    * Matar moscas a cañonazos para un juego 2D.
+
+* Phaser.io
+* www.phaser.io
+* Framework
+* MIT
+* Características
+     * Uso de javascript.
+     * Código del framework en GitHub.
+     * 
+* Limitaciones
+     * Rendimiento.
 
 
