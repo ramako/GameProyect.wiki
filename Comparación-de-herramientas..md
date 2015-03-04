@@ -31,8 +31,19 @@ El juego va a ser un plataformas en 2D para la web.
      * Obligado a usar javascript.
      * No tiene un diseño modular específico, la arquitectura la creas tu.
 
-*
-*
+* Construct 2
+* https://www.scirra.com/construct2
+* IDE
+* Versión de prueba gratuita
+* Características
+     * Muy fácil de usar.
+     * Mucha documentación.
+     * Multiplataforma.
+* Limitaciones
+     * La versión de prueba gratuita es muy limitada.
+     * Limitado a lo que el IDE te ofrece.
+     * Rendimiento.
+
 
 
 
