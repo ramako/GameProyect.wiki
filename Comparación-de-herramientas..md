@@ -60,7 +60,10 @@ Las razones han sido:
 * Documentación extensa y bastantes ejemplos en la web.
 
 * Algunos juegos hechos con Phaser.io 
+
    ** http://www.zefwebdesign.co.uk/moon/
+
    ** http://topdownsoccer.foosballmanager.com/
+
    ** http://portalrun.azurewebsites.net/
 
