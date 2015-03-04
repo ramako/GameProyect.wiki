@@ -15,10 +15,7 @@ El juego va a ser un plataformas en 2D para la web.
     * Limitado a lo que el IDE te ofrece.
     * Control de versiones.
     * Matar moscas a cañonazos para un juego 2D.
-
-
 ***
-
 * Phaser.io
 * http://www.phaser.io
 * Framework
