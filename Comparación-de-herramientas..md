@@ -7,8 +7,7 @@ El juego va a ser un plataformas en 2D para la web.
 * http://www.unity3d.com
 * IDE
 * Versión de prueba gratuita.
-
-  75 $/mes
+  * 75 $/mes
 * Características
     * Documentación y comunidad muy extensa.
     * Facilidad de uso.
@@ -40,6 +39,8 @@ El juego va a ser un plataformas en 2D para la web.
 * https://www.scirra.com/construct2
 * IDE
 * Versión de prueba gratuita
+   * Licencia personal 99 €
+   * Licencia Business 329,99 €
 * Características
      * Muy fácil de usar.
      * Mucha documentación.
