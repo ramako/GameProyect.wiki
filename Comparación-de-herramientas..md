@@ -7,6 +7,7 @@ El juego va a ser un plataformas en 2D para la web.
 * http://www.unity3d.com
 * IDE
 * Versión de prueba gratuita.
+
   75 $/mes
 * Características
     * Documentación y comunidad muy extensa.
